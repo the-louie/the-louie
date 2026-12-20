@@ -1,6 +1,7 @@
 - 👋 Hi, I’m @the-louie
 - 👀 I’m interested in creating tools to make my day easier
-- 🌱 I’m currently learning unnecessary ways to abuse keyboards
+- 🌱 I’m currently learning unnecessary ways to improve meshcore
+- 💖 [![ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/H8P62CRRAT)
 - 📫 Find me at the@louie.se
 
 <!---
