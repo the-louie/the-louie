@@ -4,6 +4,9 @@
 - 💖 If something of mine saved you time, you can [buy me a coffee on Ko-fi](https://ko-fi.com/H8P62CRRAT)
 - 📫 Find me at the@louie.se
 
+
+---
+
 <a href="https://ko-fi.com/H8P62CRRAT"><img src="https://ko-fi.com/img/githubbutton_sm.svg" alt="Support me on Ko-fi" height="32"></a>
 
 <!---
